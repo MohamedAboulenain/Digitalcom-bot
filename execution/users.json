@@ -1,0 +1,546 @@
+{
+  "users": {
+    "1989912076": {
+      "name": "Rania Saleh",
+      "role": "management",
+      "active": true,
+      "employee_id": "EMP-1099"
+    },
+    "8229017326": {
+      "name": "Sara Ibrahim",
+      "role": "maintenance",
+      "active": true,
+      "employee_id": "EMP-1094"
+    }
+  },
+  "roles": {
+    "admin": [
+      "general",
+      "management",
+      "engineering",
+      "technical",
+      "financial",
+      "maintenance"
+    ],
+    "management": [
+      "general",
+      "management"
+    ],
+    "engineering": [
+      "general",
+      "engineering"
+    ],
+    "technical": [
+      "general",
+      "technical"
+    ],
+    "financial": [
+      "general",
+      "financial"
+    ],
+    "maintenance": [
+      "general",
+      "maintenance"
+    ],
+    "general": [
+      "general"
+    ]
+  },
+  "employee_registry": {
+    "EMP-1001": {
+      "name": "Lena Hassan",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1002": {
+      "name": "Dina Farouk",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1003": {
+      "name": "Yasmin Ibrahim",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1004": {
+      "name": "Sara Hassan",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1005": {
+      "name": "Dina Amin",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1006": {
+      "name": "Yasmin Nabil",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1007": {
+      "name": "Dina Ragab",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1008": {
+      "name": "Ahmed Samir",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1009": {
+      "name": "Hassan Farouk",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1010": {
+      "name": "Lena Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1011": {
+      "name": "Rania Gaber",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1012": {
+      "name": "Sara Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1013": {
+      "name": "Youssef Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1014": {
+      "name": "Layla Gaber",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1015": {
+      "name": "Mohamed Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1016": {
+      "name": "Mohamed Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1017": {
+      "name": "Hassan Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1018": {
+      "name": "Rania Gaber",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1019": {
+      "name": "Hassan Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1020": {
+      "name": "Nour Mostafa",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1021": {
+      "name": "Khaled Zaki",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1022": {
+      "name": "Yasmin Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1023": {
+      "name": "Dina Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1024": {
+      "name": "Hassan Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1025": {
+      "name": "Tarek Nabil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1026": {
+      "name": "Khaled Farouk",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1027": {
+      "name": "Dina Mostafa",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1028": {
+      "name": "Fares Hamdy",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1029": {
+      "name": "Rania Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1030": {
+      "name": "Amira Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1031": {
+      "name": "Omar Samir",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1032": {
+      "name": "Mohamed Zaki",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1033": {
+      "name": "Khaled Amin",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1034": {
+      "name": "Ahmed Mahmoud",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1035": {
+      "name": "Tarek Mahmoud",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1036": {
+      "name": "Nour Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1037": {
+      "name": "Adel Samir",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1038": {
+      "name": "Mona Amin",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1039": {
+      "name": "Omar Gaber",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1040": {
+      "name": "Adel Hassan",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1041": {
+      "name": "Amira Hassan",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1042": {
+      "name": "Mona Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1043": {
+      "name": "Fares Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1044": {
+      "name": "Mohamed Mostafa",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1045": {
+      "name": "Amira Mostafa",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1046": {
+      "name": "Adel Wahba",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1047": {
+      "name": "Yasmin Nabil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1048": {
+      "name": "Rania Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1049": {
+      "name": "Lena Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1050": {
+      "name": "Tarek Hassan",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1051": {
+      "name": "Dina Saleh",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1052": {
+      "name": "Mohamed Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1053": {
+      "name": "Sara Abdel",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1054": {
+      "name": "Dina Mansour",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1055": {
+      "name": "Yasmin Farouk",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1056": {
+      "name": "Amira Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1057": {
+      "name": "Karim Mahmoud",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1058": {
+      "name": "Hana Gaber",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1059": {
+      "name": "Khaled Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1060": {
+      "name": "Youssef Abdel",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1061": {
+      "name": "Karim Nabil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1062": {
+      "name": "Omar Hamdy",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1063": {
+      "name": "Khaled Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1064": {
+      "name": "Yasmin Mahmoud",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1065": {
+      "name": "Yasmin Hassan",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1066": {
+      "name": "Nour Hamdy",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1067": {
+      "name": "Karim Zaki",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1068": {
+      "name": "Youssef Hassan",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1069": {
+      "name": "Khaled Sayed",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1070": {
+      "name": "Amira Farouk",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1071": {
+      "name": "Karim Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1072": {
+      "name": "Sara Abdel",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1073": {
+      "name": "Fares Fouad",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1074": {
+      "name": "Nour Ali",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1075": {
+      "name": "Nour Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1076": {
+      "name": "Dina Zaki",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1077": {
+      "name": "Dina Saleh",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1078": {
+      "name": "Layla Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1079": {
+      "name": "Fares Saleh",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1080": {
+      "name": "Hassan Nabil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1081": {
+      "name": "Hassan Zaki",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1082": {
+      "name": "Mona Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1083": {
+      "name": "Ahmed Ragab",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1084": {
+      "name": "Lena Ibrahim",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1085": {
+      "name": "Adel Mansour",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1086": {
+      "name": "Mohamed Khalil",
+      "department": "Engineering",
+      "role": "engineering"
+    },
+    "EMP-1087": {
+      "name": "Nour Ragab",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1088": {
+      "name": "Layla Amin",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1089": {
+      "name": "Yasmin Sayed",
+      "department": "Technical",
+      "role": "technical"
+    },
+    "EMP-1090": {
+      "name": "Hassan Mahmoud",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1091": {
+      "name": "Omar Mansour",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1092": {
+      "name": "Karim Abdel",
+      "department": "General",
+      "role": "general"
+    },
+    "EMP-1093": {
+      "name": "Hassan Amin",
+      "department": "Maintenance",
+      "role": "maintenance"
+    },
+    "EMP-1094": {
+      "name": "Sara Ibrahim",
+      "department": "Maintenance",
+      "role": "maintenance"
+    },
+    "EMP-1095": {
+      "name": "Sara Hassan",
+      "department": "Financial",
+      "role": "financial"
+    },
+    "EMP-1096": {
+      "name": "Hassan Samir",
+      "department": "Financial",
+      "role": "financial"
+    },
+    "EMP-1097": {
+      "name": "Hana Mostafa",
+      "department": "Financial",
+      "role": "financial"
+    },
+    "EMP-1099": {
+      "name": "Rania Saleh",
+      "department": "Management",
+      "role": "management"
+    },
+    "EMP-1100": {
+      "name": "Mohamed Aboulenain",
+      "department": "Engineering",
+      "role": "engineering"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+python-telegram-bot==21.5
+openai>=2.0.0
+chromadb>=1.5.1
+sentence-transformers>=3.1.1
+pypdf==4.3.1
+python-dotenv==1.0.1
+openpyxl>=3.1.0
+python-dateutil>=2.9.0
+sendgrid>=6.11.0
+openai-whisper>=20231117

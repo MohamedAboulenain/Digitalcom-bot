@@ -1,0 +1,29 @@
+[
+  {
+    "ticket_id": "TKT-20260226-152515",
+    "req_id": "WO-20260226-152503",
+    "client_name": "Ahmed Hassan 11",
+    "ticket_type": "maintenance",
+    "status": "rejected",
+    "created_by_name": "Rania Saleh",
+    "created_at": "2026-02-26T15:25:15.557379+00:00",
+    "updated_at": "2026-02-26T15:26:28.832790+00:00",
+    "history": [
+      {
+        "status": "awaiting_response",
+        "by": "Rania Saleh",
+        "at": "2026-02-26T15:25:15.557379+00:00"
+      },
+      {
+        "status": "device_in_maintenance",
+        "by": "Sara Ibrahim",
+        "at": "2026-02-26T15:25:33.738738+00:00"
+      },
+      {
+        "status": "rejected",
+        "by": "Sara Ibrahim",
+        "at": "2026-02-26T15:26:28.832790+00:00"
+      }
+    ]
+  }
+]

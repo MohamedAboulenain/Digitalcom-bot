@@ -1,0 +1,46 @@
+[
+  {
+    "ticket_id": "TKT-20260227-005021",
+    "req_id": "WO-20260227-004830",
+    "client_name": "Yasin Mansour",
+    "ticket_type": "technical",
+    "status": "confirmed",
+    "created_by_name": "Rania Saleh",
+    "created_at": "2026-02-27T00:50:21.110094+00:00",
+    "updated_at": "2026-02-27T00:51:41.841941+00:00",
+    "history": [
+      {
+        "status": "awaiting_response",
+        "by": "Rania Saleh",
+        "at": "2026-02-27T00:50:21.110094+00:00"
+      },
+      {
+        "status": "confirmed",
+        "by": "Nour Ragab",
+        "at": "2026-02-27T00:51:41.841941+00:00"
+      }
+    ]
+  },
+  {
+    "ticket_id": "TKT-20260227-012728",
+    "req_id": "WO-20260227-012546",
+    "client_name": "Yasin Mansour",
+    "ticket_type": "technical",
+    "status": "confirmed",
+    "created_by_name": "Rania Saleh",
+    "created_at": "2026-02-27T01:27:28.399695+00:00",
+    "updated_at": "2026-02-27T01:28:49.231109+00:00",
+    "history": [
+      {
+        "status": "awaiting_response",
+        "by": "Rania Saleh",
+        "at": "2026-02-27T01:27:28.399695+00:00"
+      },
+      {
+        "status": "confirmed",
+        "by": "Nour Ragab",
+        "at": "2026-02-27T01:28:49.231109+00:00"
+      }
+    ]
+  }
+]

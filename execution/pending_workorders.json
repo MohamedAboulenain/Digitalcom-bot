@@ -1,0 +1,93 @@
+{
+  "WO-20260226-031845": {
+    "req_id": "WO-20260226-031845",
+    "telegram_id": "8229017326",
+    "employee_name": "Mohamed Aboulenain",
+    "employee_id": "EMP-1100",
+    "client_name": "Sherif Nabil 30",
+    "client_row": 31,
+    "client_address": "29 Sudan St, Mohandessin, Giza, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260226-031845.jpg",
+    "timestamp": "2026-02-26T03:18:45.639301+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Sherif_Nabil_30\\WO-20260226-031845_20260226_052042.jpg"
+  },
+  "WO-20260226-140520": {
+    "req_id": "WO-20260226-140520",
+    "telegram_id": "8229017326",
+    "employee_name": "Sara Ibrahim",
+    "employee_id": "EMP-1094",
+    "client_name": "Ahmed Hassan 11",
+    "client_row": 12,
+    "client_address": "12 Tahrir St, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260226-140520.jpg",
+    "timestamp": "2026-02-26T14:05:20.491320+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Ahmed_Hassan_11\\WO-20260226-140520_20260226_160545.jpg"
+  },
+  "WO-20260226-141509": {
+    "req_id": "WO-20260226-141509",
+    "telegram_id": "8229017326",
+    "employee_name": "Sara Ibrahim",
+    "employee_id": "EMP-1094",
+    "client_name": "Omar Adel 3",
+    "client_row": 4,
+    "client_address": "18 Makram Ebeid St, Nasr City, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260226-141509.jpg",
+    "timestamp": "2026-02-26T14:15:09.011604+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Omar_Adel_3\\WO-20260226-141509_20260226_161527.jpg"
+  },
+  "WO-20260226-152503": {
+    "req_id": "WO-20260226-152503",
+    "telegram_id": "8229017326",
+    "employee_name": "Sara Ibrahim",
+    "employee_id": "EMP-1094",
+    "client_name": "Ahmed Hassan 11",
+    "client_row": 12,
+    "client_address": "12 Tahrir St, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260226-152503.jpg",
+    "timestamp": "2026-02-26T15:25:03.184760+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Ahmed_Hassan_11\\WO-20260226-152503_20260226_172515.jpg"
+  },
+  "WO-20260227-004830": {
+    "req_id": "WO-20260227-004830",
+    "telegram_id": "8229017326",
+    "employee_name": "Nour Ragab",
+    "employee_id": "EMP-1087",
+    "client_name": "Yasin Mansour",
+    "client_row": 4,
+    "client_address": "18 Makram Ebeid St, Nasr City, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260227-004830.jpg",
+    "timestamp": "2026-02-27T00:48:30.176123+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Yasin_Mansour\\WO-20260227-004830_20260227_025020.jpg"
+  },
+  "WO-20260227-012546": {
+    "req_id": "WO-20260227-012546",
+    "telegram_id": "8229017326",
+    "employee_name": "Nour Ragab",
+    "employee_id": "EMP-1087",
+    "client_name": "Yasin Mansour",
+    "client_row": 4,
+    "client_address": "18 Makram Ebeid St, Nasr City, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260227-012546.jpg",
+    "timestamp": "2026-02-27T01:25:46.883139+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Yasin_Mansour\\WO-20260227-012546_20260227_032728.jpg"
+  },
+  "WO-20260227-013228": {
+    "req_id": "WO-20260227-013228",
+    "telegram_id": "8229017326",
+    "employee_name": "Nour Ragab",
+    "employee_id": "EMP-1087",
+    "client_name": "Yasin Mansour Sahel",
+    "client_row": 9,
+    "client_address": "14 Ahmed Shawky St, Zamalek, Cairo, Egypt",
+    "temp_image_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\.tmp\\workorders\\WO-20260227-013228.jpg",
+    "timestamp": "2026-02-27T01:32:28.112779+00:00",
+    "status": "stored",
+    "stored_path": "C:\\Mohamed Aboulenain\\Agentic Projects\\AGENT1\\documents\\Clients\\work_orders\\Yasin_Mansour_Sahel\\WO-20260227-013228_20260227_033737.jpg"
+  }
+}

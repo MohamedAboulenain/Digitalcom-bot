@@ -1,0 +1,29 @@
+[
+  {
+    "ticket_id": "TKT-20260227-013738",
+    "req_id": "WO-20260227-013228",
+    "client_name": "Yasin Mansour Sahel",
+    "ticket_type": "maintenance",
+    "status": "device_maintained",
+    "created_by_name": "Rania Saleh",
+    "created_at": "2026-02-27T01:37:38.615264+00:00",
+    "updated_at": "2026-02-27T01:39:10.481820+00:00",
+    "history": [
+      {
+        "status": "awaiting_response",
+        "by": "Rania Saleh",
+        "at": "2026-02-27T01:37:38.615264+00:00"
+      },
+      {
+        "status": "device_in_maintenance",
+        "by": "Sara Ibrahim",
+        "at": "2026-02-27T01:38:27.269779+00:00"
+      },
+      {
+        "status": "device_maintained",
+        "by": "Sara Ibrahim",
+        "at": "2026-02-27T01:39:10.481820+00:00"
+      }
+    ]
+  }
+]
